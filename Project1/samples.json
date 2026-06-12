@@ -1,0 +1,37 @@
+[
+  {
+    "sampleId": "S001",
+    "sampleName": "알파시료",
+    "avgProductionTime": 4.5,
+    "currentStock": 120,
+    "yield": 92.3
+  },
+  {
+    "sampleId": "S002",
+    "sampleName": "베타시료",
+    "avgProductionTime": 6.0,
+    "currentStock": 25,
+    "yield": 87.1
+  },
+  {
+    "sampleId": "S003",
+    "sampleName": "감마시료",
+    "avgProductionTime": 3.2,
+    "currentStock": 8,
+    "yield": 95.6
+  },
+  {
+    "sampleId": "S004",
+    "sampleName": "델타시료",
+    "avgProductionTime": 8.1,
+    "currentStock": 200,
+    "yield": 78.4
+  },
+  {
+    "sampleId": "S005",
+    "sampleName": "엡실론시료",
+    "avgProductionTime": 5.5,
+    "currentStock": 30,
+    "yield": 89.9
+  }
+]

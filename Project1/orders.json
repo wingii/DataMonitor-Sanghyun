@@ -1,0 +1,72 @@
+[
+  {
+    "orderId": "O001",
+    "customerName": "한국제약",
+    "sampleId": "S001",
+    "quantity": 50,
+    "status": "Completed"
+  },
+  {
+    "orderId": "O002",
+    "customerName": "서울바이오",
+    "sampleId": "S002",
+    "quantity": 20,
+    "status": "Processing"
+  },
+  {
+    "orderId": "O003",
+    "customerName": "대전연구소",
+    "sampleId": "S003",
+    "quantity": 5,
+    "status": "Pending"
+  },
+  {
+    "orderId": "O004",
+    "customerName": "부산케미칼",
+    "sampleId": "S001",
+    "quantity": 80,
+    "status": "Processing"
+  },
+  {
+    "orderId": "O005",
+    "customerName": "인천바이오텍",
+    "sampleId": "S004",
+    "quantity": 150,
+    "status": "Completed"
+  },
+  {
+    "orderId": "O006",
+    "customerName": "광주제약",
+    "sampleId": "S003",
+    "quantity": 3,
+    "status": "Pending"
+  },
+  {
+    "orderId": "O007",
+    "customerName": "대구바이오",
+    "sampleId": "S005",
+    "quantity": 30,
+    "status": "Processing"
+  },
+  {
+    "orderId": "O008",
+    "customerName": "울산케미",
+    "sampleId": "S002",
+    "quantity": 15,
+    "status": "Pending"
+  },
+  {
+    "orderId": "O009",
+    "customerName": "한국제약",
+    "sampleId": "S004",
+    "quantity": 100,
+    "status": "Completed"
+  },
+  {
+    "orderId": "O010",
+    "customerName": "서울바이오",
+    "sampleId": "S005",
+    "quantity": 25,
+    "status": "Pending"
+  }
+]
